@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motiiiiiii ❤️</title>
+<style>
+body {
+  background: linear-gradient(135deg,#ff758c,#ffb6c1);
+  font-family: Arial,sans-serif;
+  text-align: center;
+  color: white;
+  padding: 25px 15px;
+}
+.card {
+  max-width: 480px;
+  margin: 25px auto;
+  padding: 25px;
+  background: #ffffff30;
+  border-radius: 25px;
+}
+p {font-size:18px;line-height:1.8;}
+h1 {font-size:35px;}
+button {
+  background:white;
+  color:#ff4081;
+  border:0;
+  border-radius:25px;
+  padding:15px 22px;
+  font-size:17px;
+  margin:10px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+
+<h1>Helloooo Motiiiiiii 😘❤️</h1>
+<h2>Welcome, Miss Trouble! 😂</h2>
+
+<p>First of all, who gave you permission to be this cute? 👀</p>
+
+<p>Are you WiFi? Because I'm feeling a strong connection. 🤭</p>
+
+<p>Your smile is my favourite distraction. 
+I was productive before I met you. Now look at me! 😭</p>
+
+<p>I don't need coffee anymore. One look at you and my heart starts running at 100 km/h. 😂</p>
+
+<p>Stop looking so pretty. I'm trying to behave here. 😏</p>
+
+<p>You're 50% cuteness, 50% attitude and 100% headache. 🤣</p>
+
+<p>If teasing you was a job, I'd be employee of the month. 🏆</p>
+
+<p>One date with you? No, I want unlimited subscriptions. 🍕😘</p>
+
+<p>And please stop stealing my heart. At least leave some money for its rent. 😂❤️</p>
+
+<h2>IMPORTANT QUESTION 👀</h2>
+<p>Do you admit that I'm your favourite person?</p>
+
+<button onclick="document.getElementById('answer').innerHTML='I KNEW ITTT! 😂❤️ Now give me a kiss! 😘'">
+YESSS 😘
+</button>
+
+<button onclick="document.getElementById('answer').innerHTML='Wrong answer! Try again, Miss Attitude! 🤣💗'">
+NOOO 🙄
+</button>
+
+<h2 id="answer"></h2>
+
+<p>Final warning 🚨</p>
+<p>Talking to me may cause uncontrollable smiling, blushing and addiction to my stupid jokes. 🤡</p>
+
+<h1>Love you, Motiiiiiii 💋</h1>
+<p>Now stop smiling at your phone. I know you are! 😂❤️</p>
+
+</div>
+</body>
+</html>
